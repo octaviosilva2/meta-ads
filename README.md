@@ -9,6 +9,17 @@
 
 ## English
 
+## Project snapshot
+
+| Item | Information |
+|---|---|
+| **Status** | Prototype (active development) |
+| **My role** | Product thinking, agent + Meta API integration, implementation and validation |
+| **Collaboration** | Pair-built with Kauan (partner) |
+| **Outcome** | Working agentic prototype: reads real campaign metrics and executes actions (create / pause campaigns and ads) through the Meta Marketing API — with mock and real Graph API modes |
+| **Stack** | Python · FastAPI · Anthropic SDK (tool runner) · MCP · React 19 · Vite · Recharts |
+| **Privacy** | No client ad traffic; no production-ready auth; mock mode by default. Published as a history-free snapshot. |
+
 ### What it is
 
 A dashboard for managing Meta Ads (Facebook/Instagram) traffic: campaign
